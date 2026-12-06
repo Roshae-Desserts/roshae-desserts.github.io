@@ -157,3 +157,47 @@ footer .flogo{height:3rem;margin:0 auto .8rem}
   .hero .actions .btn:not(.alt){display:none}
   .hero .actions .btn.alt{background:var(--royal);color:var(--cream);box-shadow:none}
 }
+
+/* order picker: product tabs and tally */
+.ptabs{grid-column:1/-1;display:flex;gap:.7rem;flex-wrap:wrap;padding-top:.6rem}
+.ptabs button{position:relative;font:600 1rem var(--body);color:var(--royal);background:var(--cream);border:2px solid var(--royal);border-radius:999px;padding:.4rem 1.1rem;cursor:pointer}
+.ptabs button.on{background:var(--royal);color:var(--cream)}
+.tally{grid-column:1/-1;background:var(--cream);border:2px solid var(--royal);border-radius:1rem;padding:.7rem 1rem}
+.tally h3{font-size:1.5rem;margin-bottom:.3rem}
+.tally ul{list-style:none;padding:0;display:grid;gap:.35rem}
+.tally li{display:flex;align-items:center;gap:.7rem}
+.tally .nm{flex:1;font-weight:600}
+.tally .none{opacity:.65}
+.tally .mini{display:flex;gap:.3rem}
+.tally .mini button{width:1.9rem;height:1.9rem;border-radius:50%;border:2px solid var(--royal);background:transparent;color:var(--royal);font:600 1.1rem/1 var(--body);cursor:pointer}
+.ptabs em{position:absolute;top:-.65rem;right:-.45rem;padding:.08rem .5rem;font:italic 700 .72rem/1.3 var(--body);color:#fff;background:#ee4b3a;border-radius:999px;transform:rotate(9deg);box-shadow:0 1px 3px rgba(0,0,0,.25);pointer-events:none}
+
+/* Offerings slideshow */
+.offer{padding:0;position:relative;overflow:hidden}
+.slides{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;overscroll-behavior-x:contain}
+.slides::-webkit-scrollbar{display:none}
+.slide{flex:0 0 100%;min-width:0;scroll-snap-align:start;scroll-snap-stop:always;padding:5rem 0 6.5rem;background:var(--cream);color:var(--royal)}
+.slide.theme-sky{background:var(--sky)}
+.slide.theme-cocoa{background:var(--cocoa);color:var(--cream)}
+.slide .size{border-top-color:currentColor}
+.slide .size:last-of-type{border-bottom:0}
+.sizelist{border-bottom:2px solid currentColor}
+.slide .desc{max-width:30rem;margin-bottom:1.4rem}
+.slide .new{display:inline-block;vertical-align:top;margin-left:.6rem;padding:.12rem .6rem;font:italic 700 .9rem/1.3 var(--body);color:#fff;background:#ee4b3a;border-radius:999px;transform:rotate(9deg);box-shadow:0 1px 3px rgba(0,0,0,.25)}
+.sbtns{display:flex;gap:.7rem;flex-wrap:wrap;margin-top:1.4rem}
+.theme-cocoa .btn{background:var(--cream);color:var(--cocoa)}
+.theme-cocoa .btn.alt{background:transparent;color:var(--cream);box-shadow:inset 0 0 0 2px var(--cream)}
+.octrl{position:absolute;left:0;right:0;bottom:1.4rem;max-width:68rem;margin:0 auto;padding:0 1.25rem;display:flex;align-items:center;gap:.6rem;color:var(--royal)}
+.offer[data-theme=cocoa] .octrl{color:var(--cream)}
+.bars{display:flex;gap:.6rem}
+.bar{flex:0 0 5.5rem;background:none;border:0;padding:.7rem 0;cursor:pointer;color:inherit}
+.trk{display:block;height:.5rem;border-radius:999px;overflow:hidden;background:color-mix(in srgb,currentColor 25%,transparent)}
+.fill{display:block;height:100%;width:0;background:currentColor}
+.bar.on .fill{animation:fill var(--sec,6s) linear forwards}
+.offer.stopped .bar.on .fill{animation:none;width:100%}
+
+@keyframes fill{from{width:0}to{width:100%}}
+.ctl{width:2.2rem;height:2.2rem;border-radius:50%;border:2px solid currentColor;background:transparent;color:inherit;font:600 1rem/1 var(--body);cursor:pointer;padding:0}
+@media (hover:none){.ctl.arr{display:none}}
+@media (max-width:760px){.slide{padding:3.5rem 0 6rem}}
+@media (prefers-reduced-motion:reduce){.slides{scroll-behavior:auto}}

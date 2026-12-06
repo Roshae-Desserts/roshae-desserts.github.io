@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Roshae Desserts – Pre-order Classic Tiramisu</title>
-<meta name="description" content="Handmade Classic Tiramisu from Roshae. Pre-order Petite or Grande for delivery.">
+<title>Roshae Desserts – Pre-order Handmade Tiramisu</title>
+<meta name="description" content="Handmade tiramisu from Roshae. Pre-order Petite or Grande for delivery in Karachi.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Shrikhand&family=Bebas+Neue&family=Josefin+Sans:wght@400;600&display=swap" rel="stylesheet">
@@ -45,21 +45,9 @@
   <div data-dir="1">TIRAMISU TIRAMISU TIRAMISU</div>
 </section>
 
-<section class="sizes" id="sizes">
-  <div class="wrap">
-    <div>
-      <h2>Classic Tiramisu</h2>
-      <div class="size">
-        <h3>Petite</h3><span class="price">PKR 1,700</span>
-        <p>200g pack, serves 1–2. Just for you.</p>
-      </div>
-      <div class="size">
-        <h3>Grande</h3><span class="price">PKR 6,800</span>
-        <p>800g pack, serves 6–8. To share with your favorite people.</p>
-      </div>
-    </div>
-    <img class="pic" src="images/grande-top.jpg" alt="Top-down view of a Grande tiramisu box with the Roshae label" width="900" height="1200" loading="lazy">
-  </div>
+<section class="sizes offer" id="sizes" aria-roledescription="carousel" aria-label="Our offerings" data-theme="cream">
+  <div class="slides" id="slides"></div>
+  <div class="octrl" id="ctrl"></div>
 </section>
 
 <section class="rband" aria-hidden="true">
@@ -72,7 +60,7 @@
   <div class="wrap">
     <h2>How to pre-order</h2>
     <ol>
-      <li><h3>Fill in the form</h3><p>Pick Petite or Grande, the quantity, and when you want it delivered.</p></li>
+      <li><h3>Fill in the form</h3><p>Pick your flavour and size, the quantity, and when you want it delivered.</p></li>
       <li><h3>We confirm</h3><p>We check your order and message you to confirm the details.</p></li>
       <li><h3>Pay and enjoy</h3><p>Pay cash on delivery, or by advance bank transfer.</p></li>
     </ol>
@@ -84,19 +72,7 @@
   <div class="wrap">
     <h2>Place your pre-order</h2>
     <form id="orderForm" novalidate>
-      <div class="pick">
-        <div class="prev" aria-hidden="true"><img id="prevP" class="on" src="images/petite.jpg" alt="" style="object-position:50% 56%"><img id="prevG" src="images/grande.jpg" alt="" style="object-position:50% 65%"></div>
-        <div class="sizesel">
-          <div class="srow" data-size="Petite">
-            <div><strong>Petite</strong><span>200g, serves 1–2</span><span>PKR 1,700</span></div>
-            <div class="step"><button type="button" aria-label="One less Petite" data-d="-1">−</button><input name="qP" type="number" min="0" max="20" value="1" aria-label="Petite quantity"><button type="button" aria-label="One more Petite" data-d="1">+</button></div>
-          </div>
-          <div class="srow" data-size="Grande">
-            <div><strong>Grande</strong><span>800g, serves 6–8</span><span>PKR 6,800</span></div>
-            <div class="step"><button type="button" aria-label="One less Grande" data-d="-1">−</button><input name="qG" type="number" min="0" max="20" value="0" aria-label="Grande quantity"><button type="button" aria-label="One more Grande" data-d="1">+</button></div>
-          </div>
-        </div>
-      </div>
+      <div class="pick" id="pick"></div>
       <div class="f"><label for="date">Delivery date</label><input id="date" name="date" type="date" required></div>
       <div class="f"><label for="time">Preferred delivery time</label><input id="time" name="time" type="time"></div>
       <div class="f"><label for="pay">Payment</label>
@@ -150,6 +126,7 @@
 
 <script src="js/config.js"></script>
 <script src="js/order.js"></script>
+<script src="js/offerings.js"></script>
 <script src="js/motion.js"></script>
 </body>
 </html>
