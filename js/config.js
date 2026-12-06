@@ -22,7 +22,7 @@ const PRODUCTS = [
     sizes: [
       { size: "Petite", price: 1700, weight: "200g", serves: "1–2", note: "Just for you.", photo: "images/petite.jpg", pos: "50% 56%" },
       { size: "Grande", price: 6800, weight: "800g", serves: "6–8", note: "To share with your favorite people.", photo: "images/grande.jpg", pos: "50% 65%" } ] },
-  { id: "chocolate", name: "Chocolate Tiramisu", tab: "Chocolate", badge: "New!", theme: "cocoa", available: false,
+  { id: "chocolate", name: "Chocolate Tiramisu", tab: "Chocolate", badge: "New!", theme: "cocoa", available: true,
     desc: "",
     slidePhoto: "images/grande-top.jpg", slideAlt: "Chocolate tiramisu",
     sizes: [
